@@ -8,7 +8,7 @@ index 039fa4694..7a1f0c1eb 100644
  esac
 +
 +case ${target} in
-+*-webos-*|*-lgtv-*)
++arm*-webos-*|arm*-lgtv-*)
 +	tm_file="${tm_file} linux-webos.h"
 +	extra_options="${extra_options} linux-webos.opt"
 +	;;

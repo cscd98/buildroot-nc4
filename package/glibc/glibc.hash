@@ -1,6 +1,9 @@
 # Locally calculated
 sha256  e6efd9266bda0fec6191af5bcc56fa8502e981bd0db7d262433b02875680ec8b  glibc-fe819f0414e6385206dc8682c20d681ee0eb5998.tar.gz
 
+# webOS 11
+sha256  97f84f3b7588cd54093a6f6389b0c1a81e70d99708d74963a2e3eab7c7dc942d  glibc-2.39.tar.gz
+
 # Hashes for license files
 sha256  204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994  COPYING
 sha256  ca0061fc1381a3ab242310e4b3f56389f28e3d460eb2fd822ed7a21c6f030532  COPYING.LIB
